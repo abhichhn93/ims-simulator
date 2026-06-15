@@ -1,5 +1,11 @@
 # IMS / VoLTE Simulator in C++17
 
+> **This repo has moved.** It now lives as part of the combined repo
+> [abhichhn93/4g-5g-ims-simulators](https://github.com/abhichhn93/4g-5g-ims-simulators)
+> (alongside the sibling 4G EPC and 5G Core projects) — see
+> [`ims-simulator/`](https://github.com/abhichhn93/4g-5g-ims-simulators/tree/main/ims-simulator)
+> there for the current version. This repo is now archived/read-only.
+
 A from-scratch simulation of the **IMS (IP Multimedia Subsystem)** — the SIP +
 Diameter network that carries VoLTE voice calls — built in C++17 using raw
 TCP sockets, multithreading, and real protocol message encoding (SIP text
